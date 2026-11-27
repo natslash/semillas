@@ -11,12 +11,14 @@
 - 2026-11-06 → 25-pe-tango → lunch with Tango: he confirms he received feedback, "unclear how to correct", willing to change. Jandro delegates the format: written expectations + documentation, instant PIP if no change.
 - 2026-11-09 → 25-pe-tango, people/tango/feedback-log → Apr 2026 Leapsome review read: Jandro gave written feedback (2.4/4, Communication 1/4). **Corrects the 2026-11-05 line above:** authority did give feedback; what was never given is expectations with consequences.
 - Link: Hazel's test for a direct PIP is met twice (lunch, signed review). The pre-PIP now has to be justified on its own merits — fairness of a fresh start under a new manager — not on "nobody told him".
+- 2026-11-27 → 25-pe-tango → after four weeks: executes well against clear expectations, does not originate. california recommends Senior Engineer, possibly another domain; I concur in writing to Jandro. Three-way call w/c 2026-11-30.
 - Link: the senior peer reviewer's text (code name pending; not Comet — corrected 2026-11-09) is the richest dated evidence in the case and comes from the person with the most heat. Use the examples, verify dates, do not make him the witness.
 - Link: Comet (20-em-gross) is probably doing the missing principal work unpaid — the Tango case and the Comet retention case are the same gap seen from two sides.
 - Open: if Comet = Flint, the strongest engineer and Tango's most vocal critic are one person — his account of Tango carries both the most weight (closest to the work) and the most heat. Weight it as a primary source with a stake.
 - Link: Gross's view of Tango may be fixed (05-self) — weight his Tango input accordingly; Blanket's is the more measured source.
 
 ## Delivery and the "high-performing teams" question `#delivery`
+- 2026-11-27 → 50-jandro, 30-tech-product → managerial Jira dashboards built (feature / tech debt / bugs / unclassified), two contrasting views; Jira hygiene improvements identified, buy-in from POs and brutus pending. First concrete artefact behind O4.KR2.
 - 2026-11-04 → 40-sem-peers → O4.KR2 baseline is my owned answer to Jandro's core doubt.
 - 2026-11-05 → 30-tech-product → california: the real problem is delivery (also his interview-stage line).
 - Open: no delivery data of my own yet; everything is testimony.
@@ -46,3 +48,11 @@
 ## My onboarding `#me`
 - Week 1: access still blocked (Confluence, Miro, ChatGPT). Not yet spoken to brutus, Guy, Walrus, Comet. (Corrected 2026-11-09: the week-1 update records a lunch with Tango on 2026-11-06 and a check-in with Anchor with a weekly touchpoint established — both had been listed here as not yet done.)
 - 2026-11-06 → 50-jandro → Jandro's first read of me: fast, takes ownership, "leadership example" for pulling a runaway chat into a meeting. First Friday update went out with a "[confirm/edit]" placeholder left in.
+
+## Code names to assign `#me`
+*People in the week 2–4 Friday updates with no legend entry. Shashi assigns; the agent does not guess.*
+- the senior engineer who wrote the critical Tango review and was the week-1 retention-risk item (not Comet)
+- the PO chapter lead, Valencia
+- the Vega engineer moving into the VISA Card API EM role in January (temporary Vega cover by Comet)
+- the two Berlin stakeholders (Jour Fixes), the Sirius architect, the Orion contact, the senior visitor being prepared for
+- Also open: which EM's team is Vega? Then the transition entry moves to that `20-em-*.md`.
